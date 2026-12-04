@@ -205,7 +205,8 @@ src/alphagenome_encoder_ft/
 ├── config.py     # TrainConfig and friends
 └── cli.py        # argparse/config/run-directory scaffolding for the scripts
 configs/          # training hyperparameters, <dataset>_<stage-2 setting>.json
-docs/             # LoCon_EMA.md (stage-2 options), low_rank_head.md (first_layer_rank)
+docs/             # LoCon_EMA.md (stage-2 options), low_rank_head.md (first_layer_rank),
+                  # runtime_speed.md (mixed precision, compile, cudnn.benchmark; V100)
 scripts/
 ├── agarwal2025/  # lentiMPRA: coordinates, chromosome-split reader, train, evaluate, reproduce
 ├── gosai2024/    # episomal MPRA: prepare, construct, reader, train, evaluate, reproduce
